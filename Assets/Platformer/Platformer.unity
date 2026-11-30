@@ -400,6 +400,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Right Platform
       objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.g
+      value: 0.66271544
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7088517825477715099, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
       propertyPath: m_LocalScale.x
       value: 4
@@ -470,6 +482,18 @@ PrefabInstance:
     - target: {fileID: 282954806359020843, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
       propertyPath: m_Name
       value: Top Floor
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.g
+      value: 0.6264372
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.r
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7088517825477715099, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
       propertyPath: m_LocalScale.x
@@ -582,6 +606,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Left Platform
       objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.g
+      value: 0.6653924
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7088517825477715099, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
       propertyPath: m_LocalScale.x
       value: 4
@@ -643,9 +679,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ground Floor
       objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.g
+      value: 0.6436696
+      objectReference: {fileID: 0}
+    - target: {fileID: 3608566806147465856, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_Color.r
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7088517825477715099, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 11.88
+      objectReference: {fileID: 0}
     - target: {fileID: 7088517825477715099, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5
+      value: -4.94
       objectReference: {fileID: 0}
     - target: {fileID: 7088517825477715099, guid: 05442bb3534c0b9488a0871f833b579c, type: 3}
       propertyPath: m_LocalPosition.y
@@ -783,7 +835,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2214991532871764010, guid: 303ccef2fd2a9bc44a4015de4aaf15a3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 2214991532871764010, guid: 303ccef2fd2a9bc44a4015de4aaf15a3, type: 3}
       propertyPath: m_LocalPosition.z
