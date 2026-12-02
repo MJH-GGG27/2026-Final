@@ -20,7 +20,7 @@ public class PlayerScript : MonoBehaviour
     
     //My personal stats
     public float Speed = 5;
-    public float JumpPower = 3;
+    public float JumpPower = 13;
     public float Gravity = 3;
     
     //Variables I use to track my state
@@ -114,7 +114,7 @@ public class PlayerScript : MonoBehaviour
         if (es != null)
         {
             //Set me to be stunned
-            Stunned = 0.75f;
+            Stunned = 3.0f;
             //Pick a direction to throw me in
             Vector2 vel = new Vector2(5, 5);
             //If the monster's to my right, throw me left
