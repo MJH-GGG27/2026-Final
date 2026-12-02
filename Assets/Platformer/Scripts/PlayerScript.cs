@@ -114,7 +114,7 @@ public class PlayerScript : MonoBehaviour
         if (es != null)
         {
             //Set me to be stunned
-            Stunned = 3.0f;
+            Stunned = 0.5f;
             //Pick a direction to throw me in
             Vector2 vel = new Vector2(5, 5);
             //If the monster's to my right, throw me left
