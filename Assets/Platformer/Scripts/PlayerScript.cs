@@ -20,8 +20,8 @@ public class PlayerScript : MonoBehaviour
     
     //My personal stats
     public float Speed = 5;
-    public float JumpPower = 13;
-    public float Gravity = 3;
+    public float JumpPower = 3;
+    public float Gravity = 1.5f;
     
     //Variables I use to track my state
     public bool OnGround = false;
