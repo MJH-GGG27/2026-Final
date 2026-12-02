@@ -1,7 +1,8 @@
-using System;
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+
 
 public class EnemyScript : MonoBehaviour
 {
@@ -49,6 +50,9 @@ public class EnemyScript : MonoBehaviour
         {
             Destroy(gameObject);
         }
+
+        Vector3 where = new Vector3();
+        where.x = Random.Range(-10.05f, 10.05f);
         
     }
 
