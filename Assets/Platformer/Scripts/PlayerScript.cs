@@ -7,6 +7,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 using Random = UnityEngine.Random;
+using TMPro;
 
 public class PlayerScript : MonoBehaviour
 {
@@ -22,7 +23,15 @@ public class PlayerScript : MonoBehaviour
     public float Speed = 5;
     public float JumpPower = 3;
     public float Gravity = 1.5f;
-    
+
+    public int Score = 0;
+    public int Health = 3;
+
+    public TextMeshPro ScoreText;
+
+    public TextMeshPro HealthText;
+
+
     //Variables I use to track my state
     public bool OnGround = false;
     public bool FacingLeft = false;
