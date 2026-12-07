@@ -64,6 +64,8 @@ public class EnemyScript : MonoBehaviour
         {
             TurnAround();
         }
+
+
     }
 
     //Toggle me to turn around
