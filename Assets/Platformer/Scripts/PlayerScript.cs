@@ -24,7 +24,12 @@ public class PlayerScript : MonoBehaviour
     public float JumpPower = 3;
     public float Gravity = 1.5f;
 
+    //This is how many points we currently have
     public int Score = 0;
+
+    public ScoreManager scoreScript;
+
+    // This is the player's health
     public int Health = 3;
 
     public TextMeshPro ScoreText;
@@ -140,7 +145,7 @@ public class PlayerScript : MonoBehaviour
         {
             //This checks to see if the thing you bumped into had the Hazard tag
             //If it does...
-            if (other.gameObject.CompareTag("SpikeBall"))
+            if (other.gameObject.CompareTag("Spike Ball"))
             {
                 UpdateHealth();
 
