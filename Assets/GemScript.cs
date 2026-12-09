@@ -1,16 +1,17 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class GemScript : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    //The player calls this function on the gem whenever they bump into it
+    //You can change its contents if you want something different to happen on collection
+    //For example, what if the gem teleported to a new location instead of being destroyed?
+    public void GetBumped()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        //This destroys the gem
+        Destroy(gameObject);
     }
 }
+
+

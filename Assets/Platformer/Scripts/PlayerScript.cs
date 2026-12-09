@@ -45,6 +45,10 @@ public class PlayerScript : MonoBehaviour
     {
         //Set our rigidbody's gravity to match our stats 
         RB.gravityScale = Gravity;
+
+        //During setup we call UpdateScore to make sure our score text looks correct
+        UpdateScore();
+        UpdateHealth();
     }
 
     void Update()
@@ -132,11 +136,66 @@ public class PlayerScript : MonoBehaviour
             //And toss me
             RB.AddForce(vel,ForceMode2D.Impulse);
         }
+
+        {
+            //This checks to see if the thing you bumped into had the Hazard tag
+            //If it does...
+            if (other.gameObject.CompareTag("SpikeBall"))
+            {
+                UpdateHealth();
+
+                Health--;
+                if (Health <= 0)
+                {
+                    //Run your 'you lose' function!
+                    Die();
+                }
+
+            }
+
+
+
+            //This checks to see if the thing you bumped into has the GemScript script on it
+            GemScript gem = other.gameObject.GetComponent<GemScript>();
+            //If it does, run the code block belows
+            if (gem != null)
+            {
+                //Tell the gem that you bumped into them so they can self destruct or whatever
+                gem.GetBumped();
+                //Make your score variable go up by one. . .
+                Score++;
+                //And then update the game's score text
+                UpdateScore();
+
+                if (Score >= 4)
+                {
+                    Win();
+                }
+            }
+        }
+
+}
+
+    //This function updates the game's score text to show how many points you have
+    //Even if your 'score' variable goes up, if you don't update the text the player doesn't know
+    public void UpdateScore()
+    {
+        ScoreText.text = "Score: " + Score;
     }
 
-    private void OnCollisionExit2D(Collision2D other)
+    public void UpdateHealth()
     {
-        //If I stop touching something solid, mark me as not being on the ground
-        OnGround = false;
+        HealthText.text = "Health: " + Health;
+    }
+
+    //If this function is called, the player character dies. The game goes to a 'Game Over' screen.
+    public void Die()
+    {
+        SceneManager.LoadScene("Game Over");
+    }
+
+    public void Win()
+    {
+        SceneManager.LoadScene("You Win");
     }
 }
