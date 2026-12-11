@@ -10,7 +10,6 @@ public class EnemyScript : MonoBehaviour
     public SpriteRenderer SR;
     public Rigidbody2D RB;
     public Collider2D Coll; //My main collider
-    public Collider2D Nose; //My 'did I walk into a wall' collider
     
     //My personal stats
     public float Speed = 2;
@@ -56,29 +55,6 @@ public class EnemyScript : MonoBehaviour
         
     }
 
-    private void OnCollisionEnter2D(Collision2D other)
-    {
-        //If I hit something, and the collider of mine that
-          //hit it was my nose, turn around
-        if (other.otherCollider == Nose)
-        {
-            TurnAround();
-        }
-
-
-    }
-
-    //Toggle me to turn around
-    public void TurnAround()
-    {
-        //Make FacingLeft be the opposite of what it was
-        FacingLeft = !FacingLeft;
-        //Use my FacingLeft variable to turn my whole body around
-        if(FacingLeft)
-            transform.localScale = new Vector3(-1,1,1);
-        else
-            transform.localScale = new Vector3(1,1,1);
-    }
 
     private void OnDestroy()
     {

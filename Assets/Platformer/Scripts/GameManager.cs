@@ -13,7 +13,7 @@ public class GameManager : MonoBehaviour
     //How long until the next monster spawns?
     public float SpawnTimer=0;
     //Once a monster spawns, how long until the next?
-    public float SpawnMaxTimer=3;
+    public float SpawnMaxTimer= 1.5f;
     //Where do the monsters spawn?
     public Vector3 EnemySpawnPos;
 
@@ -40,9 +40,10 @@ public class GameManager : MonoBehaviour
             //Spawn an enemy at the EnemySpawnPos position
             EnemyScript e = Instantiate(EnemyPrefab,
                 EnemySpawnPos, Quaternion.identity);
-            //50/50 chance you turn the enemy around
-            if(Random.Range(0,1f) < 0.5f)
-                e.TurnAround();
+
+            Vector3 where = new Vector3();
+            where.x = Random.Range(-10.05f, 10.05f);
+
         }
     }
 }
