@@ -143,9 +143,9 @@ public class PlayerScript : MonoBehaviour
         }
 
         {
-            //This checks to see if the thing you bumped into had the Hazard tag
+            //This checks to see if the thing you bumped into had the SpikeBall tag
             //If it does...
-            if (other.gameObject.CompareTag("Spike Ball"))
+            if (other.gameObject.CompareTag("SpikeBall"))
             {
                 UpdateHealth();
 
