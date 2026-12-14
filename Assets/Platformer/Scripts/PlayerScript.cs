@@ -53,7 +53,6 @@ public class PlayerScript : MonoBehaviour
 
         //During setup we call UpdateScore to make sure our score text looks correct
         UpdateScore();
-        UpdateHealth();
     }
 
     void Update()
@@ -132,7 +131,7 @@ public class PlayerScript : MonoBehaviour
         if (es != null)
         {
             //Set me to be stunned
-            Stunned = 0.5f;
+            Stunned = 0.6f;
             //Pick a direction to throw me in
             Vector2 vel = new Vector2(5, 5);
             //If the monster's to my right, throw me left
@@ -143,20 +142,6 @@ public class PlayerScript : MonoBehaviour
         }
 
         {
-            //This checks to see if the thing you bumped into had the SpikeBall tag
-            //If it does...
-            if (other.gameObject.CompareTag("SpikeBall"))
-            {
-                UpdateHealth();
-
-                Health--;
-                if (Health <= 0)
-                {
-                    //Run your 'you lose' function!
-                    Die();
-                }
-
-            }
 
 
 
@@ -188,16 +173,6 @@ public class PlayerScript : MonoBehaviour
         ScoreText.text = "Score: " + Score;
     }
 
-    public void UpdateHealth()
-    {
-        HealthText.text = "Health: " + Health;
-    }
-
-    //If this function is called, the player character dies. The game goes to a 'Game Over' screen.
-    public void Die()
-    {
-        SceneManager.LoadScene("Game Over");
-    }
 
     public void Win()
     {
