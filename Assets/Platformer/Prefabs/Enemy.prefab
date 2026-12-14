@@ -51,7 +51,6 @@ MonoBehaviour:
   SR: {fileID: 2758793591732833510}
   RB: {fileID: 2089275142445213271}
   Coll: {fileID: 9152245229331883218}
-  Nose: {fileID: 1608191317695912663}
   Speed: 2
   Gravity: 3
   OnGround: 0

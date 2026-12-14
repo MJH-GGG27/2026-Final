@@ -30,11 +30,9 @@ public class PlayerScript : MonoBehaviour
     public ScoreManager scoreScript;
 
     // This is the player's health
-    public int Health = 3;
 
     public TextMeshPro ScoreText;
 
-    public TextMeshPro HealthText;
 
 
     //Variables I use to track my state
@@ -157,7 +155,7 @@ public class PlayerScript : MonoBehaviour
                 //And then update the game's score text
                 UpdateScore();
 
-                if (Score >= 4)
+                if (Score >= 10)
                 {
                     Win();
                 }
